@@ -8739,3 +8739,13 @@ timestamp_ict,apartment_id,slot,direction,duration_min,duration_in_traffic_min,d
 2026-12-12T20:24:25+07:00,eco-green-city,0700,home_to_work,20.62,20.62,20.62,8.74,OK
 2026-12-12T20:24:25+07:00,hateco-apollo,0700,home_to_work,25.32,25.32,25.32,9.91,OK
 2026-12-12T20:24:25+07:00,iris-garden,0700,home_to_work,17.03,17.03,17.03,6.98,OK
+2026-12-12T21:58:38+07:00,vinhomes-smart-city,0730,home_to_work,22.89,22.89,22.89,11.07,OK
+2026-12-12T21:58:38+07:00,hd-mon-city,0730,home_to_work,13.7,13.7,13.7,5.34,OK
+2026-12-12T21:58:38+07:00,my-dinh-pearl,0730,home_to_work,17.96,17.96,17.96,6.99,OK
+2026-12-12T21:58:38+07:00,hoang-thanh-pearl,0730,home_to_work,23.61,23.61,23.61,10.51,OK
+2026-12-12T21:58:38+07:00,mipec-riverside,0730,home_to_work,38.11,38.11,38.11,10.73,OK
+2026-12-12T21:58:38+07:00,sunshine-riverside,0730,home_to_work,17.88,17.88,17.88,7.73,OK
+2026-12-12T21:58:38+07:00,ho-guom-plaza,0730,home_to_work,21.51,21.51,21.51,8.47,OK
+2026-12-12T21:58:38+07:00,eco-green-city,0730,home_to_work,22.08,22.08,22.08,8.74,OK
+2026-12-12T21:58:38+07:00,hateco-apollo,0730,home_to_work,25.05,25.05,25.05,9.91,OK
+2026-12-12T21:58:38+07:00,iris-garden,0730,home_to_work,17.05,17.05,17.05,6.98,OK
